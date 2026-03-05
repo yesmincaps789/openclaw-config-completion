@@ -1,0 +1,26 @@
+{
+  "name": "openclaw-config-schema",
+  "description": "Generated JSON Schema bundle and tooling for OpenClaw openclaw.json configuration.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/openclaw/openclaw.git",
+    "directory": "tools/openclaw-config-schema"
+  },
+  "private": true,
+  "keywords": [
+    "openclaw",
+    "schema",
+    "json",
+    "jsonc",
+    "configuration"
+  ],
+  "scripts": {
+    "generate:schema": "node ./scripts/generate-schema.mjs",
+    "check:schema": "node ./scripts/check-schema.mjs"
+  },
+  "devDependencies": {
+    "jiti": "^2.6.1"
+  }
+}
